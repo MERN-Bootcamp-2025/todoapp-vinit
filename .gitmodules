@@ -1,0 +1,3 @@
+[submodule "todoapp-vinit"]
+	path = todoapp-vinit
+	url = git@github.com:MERN-Bootcamp-2025/todoapp-vinit.git
